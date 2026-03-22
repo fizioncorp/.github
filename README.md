@@ -32,7 +32,7 @@ A **Fizion** é uma empresa de tecnologia focada no desenvolvimento de soluçõe
 ## 🤝 Parcerias
 Aberto a novos projetos e colaborações.
 
-📩 Contato: seuemail@email.com
+📩 Contato: fizioncorp@gmail.com
 
 ---
 > Building scalable systems for real-world problems.
